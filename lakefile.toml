@@ -1,6 +1,6 @@
 name = "Kleinberg"
 version = "0.1.0"
-defaultTargets = ["ChapterOne", "ChapterTwo", "ChapterThree"]
+defaultTargets = ["ChapterOne", "ChapterTwo", "ChapterThree", "ChapterFour", "ChapterFive", "ChapterSix", "ChapterSeven", "ChapterEight", "ChapterNine", "ChapterTen", "ChapterEleven", "ChapterTwelve", "ChapterThirteen"]
 
 [[require]]
 name = "mathlib"
@@ -21,3 +21,53 @@ roots = ["Growth", "MatchingCost", "Survey", "Heap", "Budgets", "Exercises2", "C
 name = "ChapterThree"
 srcDir = "03_Graphs"
 roots = ["Trees", "Breadth", "Traversal", "Directed", "GraphExercises", "Diameter", "Temporal"]
+
+[[lean_lib]]
+name = "ChapterFour"
+srcDir = "04_Greedy_Algorithms"
+roots = ["Scheduling", "Lateness", "Caching", "Dijkstra", "SpanningTree", "UnionFind", "Clustering", "Huffman", "Arborescence", "Licenses"]
+
+[[lean_lib]]
+name = "ChapterFive"
+srcDir = "05_Divide_and_Conquer"
+roots = ["Recurrences", "Inversions", "FFT", "ClosestPair"]
+
+[[lean_lib]]
+name = "ChapterSix"
+srcDir = "06_Dynamic_Programming"
+roots = ["Alignment", "DynamicPrograms", "IntervalPairs", "BellmanFord", "Billboard", "Hirschberg"]
+
+[[lean_lib]]
+name = "ChapterSeven"
+srcDir = "07_Network_Flow"
+roots = ["Flow", "Scaling", "Matching", "DisjointPaths", "Circulation", "FlowModels", "MinCostMatching"]
+
+[[lean_lib]]
+name = "ChapterEight"
+srcDir = "08_NP_and_Computational_Intractability"
+roots = ["GraphReductions", "SatGadgets", "ThreeMatching", "Classes", "Numerical", "Tours", "HamiltonianGadget", "NumericalChain", "Seminar"]
+
+[[lean_lib]]
+name = "ChapterNine"
+srcDir = "09_PSPACE_A_Class_of_Problems_beyond_NP"
+roots = ["Planning", "Space", "PlanSearch", "GridWalks"]
+
+[[lean_lib]]
+name = "ChapterTen"
+srcDir = "10_Extending_the_Limits_of_Tractability"
+roots = ["CoverSearch", "Forests", "Forcing", "TreeDecomposition"]
+
+[[lean_lib]]
+name = "ChapterEleven"
+srcDir = "11_Approximation_Algorithms"
+roots = ["CoverBounds", "GreedyCover", "Centers", "PathPricing", "Balancing", "Rounding", "ApproxKnapsack", "ApproxRecovery"]
+
+[[lean_lib]]
+name = "ChapterTwelve"
+srcDir = "12_Local_Search"
+roots = ["LocalSearch", "CostSharing", "LocalCenters"]
+
+[[lean_lib]]
+name = "ChapterThirteen"
+srcDir = "13_Randomized_Algorithms"
+roots = ["RandomSatHash", "Selection", "Marking", "Contraction", "Chernoff", "Probability", "RandomClosest", "BallsBins", "MarkingLaw", "QuickLaw", "PacketRouting", "RandomExercises", "Threshold"]
